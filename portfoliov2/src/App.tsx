@@ -1,7 +1,6 @@
 import { Routes, Route } from "react-router-dom";
 import Nav from "./pages/partials/Nav";
 import Home from "./pages/Home";
-import Certifications from "./pages/Certifications";
 import Contacts from "./pages/Contacts";
 import Footer from "./pages/partials/Footer";
 import NotFound from "./pages/NotFound";
@@ -14,10 +13,6 @@ function App() {
       <main className="flex-grow">
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route
-            path="/certifications"
-            element={<Certifications></Certifications>}
-          />
           <Route path="/contacts" element={<Contacts />} />
           <Route path="*" element={<NotFound />} />
         </Routes>

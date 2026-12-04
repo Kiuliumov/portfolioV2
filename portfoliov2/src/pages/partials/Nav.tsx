@@ -4,7 +4,6 @@ import CV from "../../assets/CV.pdf";
 
 const navigation = [
   { title: "Home", path: "/" },
-  { title: "Certifications", path: "/certifications" },
   { title: "Contacts", path: "/contacts" },
 ];
 
@@ -46,11 +45,7 @@ const Nav = () => {
             active
               ? "bg-sky-400/10 text-sky-400"
               : "text-gray-400 hover:bg-white/5 hover:text-white"
-          } ${
-            mobile
-              ? "w-full text-center text-2xl font-semibold"
-              : ""
-          }`}
+          } ${mobile ? "w-full text-center text-2xl font-semibold" : ""}`}
         >
           {title}
         </Link>
@@ -64,9 +59,7 @@ const Nav = () => {
       onClick={() => setMenuOpen(false)}
       tabIndex={mobile && !menuOpen ? -1 : 0}
       className={`inline-flex items-center justify-center rounded-xl bg-sky-500 font-semibold text-white shadow-lg shadow-sky-500/10 transition-all duration-200 hover:bg-sky-400 hover:shadow-sky-500/20 active:scale-95 ${
-        mobile
-          ? "mt-4 w-full max-w-xs px-6 py-3.5"
-          : "px-5 py-2.5 text-sm"
+        mobile ? "mt-4 w-full max-w-xs px-6 py-3.5" : "px-5 py-2.5 text-sm"
       }`}
     >
       Download CV
@@ -81,7 +74,7 @@ const Nav = () => {
           onClick={() => setMenuOpen(false)}
           className="text-xl font-bold tracking-tight text-white transition-colors hover:text-sky-400"
         >
-          Kiuliumov<span className="text-sky-400">.</span>
+          Kiuliumov
         </Link>
 
         <div className="hidden items-center gap-2 md:flex">
