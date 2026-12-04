@@ -1,6 +1,7 @@
 import { SocialLinks } from "../components/SocialLinks";
 import { SkillsList } from "../components/SkillsList";
 import { FaGithub } from "react-icons/fa";
+import { Link } from "react-router-dom";
 import config from "../config.json";
 
 const Home = () => {
@@ -50,15 +51,14 @@ const Home = () => {
               >
                 <FaGithub /> See My Work
               </a>
-              <a
-                href={config.siteRootURL + "/contact"}
-                target="_blank"
-                rel="noreferrer"
-                className="px-6 py-3 rounded-lg bg-gray-700 hover:bg-gray-600 font-medium flex justify-center items-center gap-2 transition-transform duration-300 transform hover:scale-105"
-              >
-                Contact Me
-              </a>
-            </div>
+
+				<Link
+					to="/contacts"
+					className="px-6 py-3 rounded-lg bg-gray-700 hover:bg-gray-600 font-medium flex justify-center items-center gap-2 transition-transform duration-300 transform hover:scale-105"
+					>
+					Contact Me
+				</Link> 
+			</div>
 
             <div className="flex justify-center md:justify-start gap-6 pt-4 text-gray-400">
               <SocialLinks />
