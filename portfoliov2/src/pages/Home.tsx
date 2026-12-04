@@ -67,9 +67,6 @@ const Home = () => {
         </div>
 
         <div className="pt-16 animate-fadeInUp">
-          <h2 className="text-xl font-semibold text-sky-400 text-center md:text-left">
-            My Skills:
-          </h2>
           <div className="flex flex-wrap gap-3 pt-4 justify-center md:justify-start">
             <SkillsList />
           </div>
